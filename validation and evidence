@@ -1,0 +1,26 @@
+## Validation and Evidence
+
+### 1. Expected Result
+- The dataset should be successfully split into training and testing sets before preprocessing.
+- Data preprocessing and One-Hot Encoding should be performed without data leakage.
+- Logistic Regression and Majority Classifier models should train successfully.
+- Both models should generate predictions on the test dataset.
+- Accuracy, Precision, Recall, and F1-Score should be calculated successfully.
+- The performance of both baseline models should be compared.
+
+### 2. Observed Result
+- The dataset was successfully divided into training and testing sets.
+- Preprocessing was performed using the training data.
+- Logistic Regression and Majority Classifier models were trained successfully.
+- Predictions were generated using the test dataset.
+- Accuracy, Precision, Recall, and F1-Score were calculated for both models.
+- The performance comparison between Logistic Regression and Majority Classifier was completed.
+
+### 3. Evidence
+The following screenshots are provided as evidence of successful project execution:
+
+1. Screenshot of train-test splitting before preprocessing.
+2. Screenshot of preprocessing and One-Hot Encoding.
+3. Screenshot of Logistic Regression model training and evaluation.
+4. Screenshot of Majority Classifier training and evaluation.
+5. Screenshot showing the comparison of both models using evaluation metrics.
